@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+#ADDITION
+data/*
+!data/.gitkeep
+.env
+*.pt
+.venv/
+.ipynb_checkpoints/
